@@ -1,3 +1,5 @@
 numpy
+scipy
 matplotlib
 pyserial
+wfdb   # only for validate_mitbih.py
